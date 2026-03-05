@@ -1,11 +1,22 @@
+<<<<<<< HEAD
 import java.util.Stack;
 import java.util.LinkedList;
 import java.util.Queue;
 import java.util.Deque;
+=======
+/*public class PalindromeCheckerApp {
+    public static void main(String[] args){
+        System.out.println("Welcome to the palindrome Checker Management System");
+        System.out.println("Version : 1.0");
+        System.out.println("System initialized successfully");
+    }
+}
+>>>>>>> ee5d4f822bdcfbabc300fd650e9dba32965cda65
 
 public class PalindromeCheckerApp {
 
     public static void main(String[] args) {
+<<<<<<< HEAD
         // UC1:
         System.out.println("=====================================");
         System.out.println(" Welcome to Palindrome Checker App ");
@@ -41,10 +52,28 @@ public class PalindromeCheckerApp {
             if (chars[left] != chars[right]) {
                 isPalindromeUC4 = false;
                 break;
+=======
+
+        String word = "madam";
+        if (isPalindrome(word)) {
+            System.out.println(word + " is a palindrome.");
+        } else {
+            System.out.println(word + " is not a palindrome.");
+        }
+    }
+
+    public static boolean isPalindrome(String str) {
+        int left = 0;
+        int right = str.length() - 1;
+        while (left < right) {
+            if (str.charAt(left) != str.charAt(right)) {
+                return false;
+>>>>>>> ee5d4f822bdcfbabc300fd650e9dba32965cda65
             }
             left++;
             right--;
         }
+<<<<<<< HEAD
 
         System.out.println("Input : " + wordUC4);
         System.out.println("Is it a palindrome: " + isPalindromeUC4);
@@ -110,3 +139,28 @@ public class PalindromeCheckerApp {
         System.out.println("Is it a palindrome: " + isPalindromeUC7);
     }
 }
+=======
+        return true;
+    }
+}*/
+
+public class PalindromeCheckerApp {
+
+    public static void main(String[] args) {
+        String word = "level";
+
+        String reversed = "";
+        for (int i = word.length() - 1; i >= 0; i--) {
+            reversed = reversed + word.charAt(i);
+        }
+        if (word.equals(reversed)) {
+            System.out.println(word + " is a palindrome.");
+        } else {
+            System.out.println(word + " is not a palindrome.");
+        }
+    }
+}
+
+
+
+>>>>>>> ee5d4f822bdcfbabc300fd650e9dba32965cda65
